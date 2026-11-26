@@ -1,0 +1,12 @@
+settings_version: 0.0.4
+datasets_dir: C:\Users\Administrator\Desktop\ACT-Net_to_github\ACT-Net\datasets
+weights_dir: weights
+runs_dir: runs
+clearml: true
+comet: true
+dvc: true
+mlflow: true
+neptune: true
+raytune: true
+tensorboard: true
+wandb: true
